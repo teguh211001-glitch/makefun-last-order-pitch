@@ -1,0 +1,4 @@
+Name: LAST ORDER
+Hook: Run the last noodle stall in a night market that only appears when it rains — every customer died with one craving left.
+Core loop: First 30 seconds: take the first ghost's order, fire the wok, and seat them before their craving fades. A bowl of soto unlocks a new burner; a wrong order closes that table forever.
+Why replay: Each rainy night brings 3 new ghosts, a new menu and one new ghost story — no two nights ever serve the same regrets.
